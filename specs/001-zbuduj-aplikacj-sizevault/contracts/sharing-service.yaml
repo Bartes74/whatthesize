@@ -1,0 +1,497 @@
+openapi: 3.0.3
+info:
+  title: SizeVault Sharing Service API
+  description: Secret Giver tokens and Trusted Circles management
+  version: 1.0.0
+
+servers:
+  - url: https://api.sizevault.com/sharing/v1
+
+paths:
+  /secret-giver/tokens:
+    post:
+      summary: Purchase Secret Giver token
+      tags: [Secret Giver]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [targetUserEmail, categories, purpose]
+              properties:
+                targetUserEmail:
+                  type: string
+                  format: email
+                categories:
+                  type: array
+                  items:
+                    $ref: '#/components/schemas/CategoryType'
+                  minItems: 1
+                purpose:
+                  type: string
+                  maxLength: 100
+                message:
+                  type: string
+                  maxLength: 200
+                paymentMethodId:
+                  type: string
+      responses:
+        '201':
+          description: Token purchased and sent
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SecretGiverToken'
+
+    get:
+      summary: Get my sent tokens
+      tags: [Secret Giver]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: status
+          in: query
+          schema:
+            type: string
+            enum: [pending, approved, denied, expired]
+      responses:
+        '200':
+          description: Sent tokens
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/SecretGiverToken'
+
+  /secret-giver/requests:
+    get:
+      summary: Get received Secret Giver requests
+      tags: [Secret Giver]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: status
+          in: query
+          schema:
+            type: string
+            enum: [pending, approved, denied, expired]
+      responses:
+        '200':
+          description: Received requests
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/SecretGiverToken'
+
+  /secret-giver/requests/{tokenId}/respond:
+    post:
+      summary: Respond to Secret Giver request
+      tags: [Secret Giver]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: tokenId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [response]
+              properties:
+                response:
+                  type: string
+                  enum: [approve, deny]
+                customPermissions:
+                  type: object
+                  properties:
+                    categories:
+                      type: array
+                      items:
+                        $ref: '#/components/schemas/CategoryType'
+                    expiresIn:
+                      type: integer
+                      minimum: 1
+                      maximum: 48
+                      description: Hours until expiry
+      responses:
+        '200':
+          description: Response recorded
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SecretGiverToken'
+
+  /secret-giver/access/{tokenCode}:
+    get:
+      summary: Access shared size data using token code
+      tags: [Secret Giver]
+      parameters:
+        - name: tokenCode
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: "^[0-9]{6}$"
+      responses:
+        '200':
+          description: Shared size data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  sharedData:
+                    type: object
+                    additionalProperties:
+                      type: array
+                      items:
+                        $ref: '#/components/schemas/SharedSizeEntry'
+                  expiresAt:
+                    type: string
+                    format: date-time
+                  remainingAccess:
+                    type: integer
+        '404':
+          description: Invalid or expired token
+        '403':
+          description: Access denied
+
+  /trusted-circles:
+    get:
+      summary: Get user's trusted circles
+      tags: [Trusted Circles]
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Trusted circles
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/TrustedCircle'
+
+    post:
+      summary: Create trusted circle
+      tags: [Trusted Circles]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+              properties:
+                name:
+                  type: string
+                  maxLength: 100
+                defaultPermissions:
+                  type: array
+                  items:
+                    $ref: '#/components/schemas/CategoryType'
+                requireApproval:
+                  type: boolean
+                  default: true
+      responses:
+        '201':
+          description: Circle created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TrustedCircle'
+        '402':
+          description: Premium subscription required
+
+  /trusted-circles/{circleId}/members:
+    post:
+      summary: Invite member to trusted circle
+      tags: [Trusted Circles]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: circleId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, permissions]
+              properties:
+                email:
+                  type: string
+                  format: email
+                displayName:
+                  type: string
+                  maxLength: 100
+                permissions:
+                  type: object
+                  properties:
+                    categories:
+                      type: array
+                      items:
+                        $ref: '#/components/schemas/CategoryType'
+                    canView:
+                      type: boolean
+                      default: true
+                    canInviteOthers:
+                      type: boolean
+                      default: false
+      responses:
+        '201':
+          description: Member invited
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TrustedCircleMember'
+
+  /trusted-circles/{circleId}/members/{memberId}:
+    put:
+      summary: Update member permissions
+      tags: [Trusted Circles]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: circleId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: memberId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                permissions:
+                  type: object
+                  properties:
+                    categories:
+                      type: array
+                      items:
+                        $ref: '#/components/schemas/CategoryType'
+                    canView:
+                      type: boolean
+                    canInviteOthers:
+                      type: boolean
+                status:
+                  type: string
+                  enum: [active, suspended]
+      responses:
+        '200':
+          description: Member updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TrustedCircleMember'
+
+    delete:
+      summary: Remove member from circle
+      tags: [Trusted Circles]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: circleId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: memberId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '204':
+          description: Member removed
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  schemas:
+    CategoryType:
+      type: string
+      enum: [shirts, pants, dresses, shoes, underwear, accessories, custom]
+
+    SecretGiverToken:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        requesterId:
+          type: string
+          format: uuid
+        targetUserId:
+          type: string
+          format: uuid
+        tokenCode:
+          type: string
+          pattern: "^[0-9]{6}$"
+        request:
+          type: object
+          properties:
+            categories:
+              type: array
+              items:
+                $ref: '#/components/schemas/CategoryType'
+            message:
+              type: string
+              nullable: true
+            purpose:
+              type: string
+        status:
+          type: string
+          enum: [pending, approved, denied, expired]
+        permissions:
+          type: object
+          properties:
+            viewUntil:
+              type: string
+              format: date-time
+            categoriesAccess:
+              type: array
+              items:
+                $ref: '#/components/schemas/CategoryType'
+        usage:
+          type: object
+          properties:
+            createdAt:
+              type: string
+              format: date-time
+            approvedAt:
+              type: string
+              format: date-time
+              nullable: true
+            lastAccessedAt:
+              type: string
+              format: date-time
+              nullable: true
+            accessCount:
+              type: integer
+        pricing:
+          type: object
+          properties:
+            cost:
+              type: number
+            currency:
+              type: string
+            transactionId:
+              type: string
+
+    SharedSizeEntry:
+      type: object
+      properties:
+        brand:
+          type: string
+        labelSize:
+          type: string
+        fitPreference:
+          type: string
+          enum: [tight, regular, loose]
+        notes:
+          type: string
+          nullable: true
+        confidence:
+          type: integer
+          minimum: 1
+          maximum: 5
+
+    TrustedCircle:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        ownerId:
+          type: string
+          format: uuid
+        name:
+          type: string
+        members:
+          type: array
+          items:
+            $ref: '#/components/schemas/TrustedCircleMember'
+        settings:
+          type: object
+          properties:
+            maxMembers:
+              type: integer
+            defaultPermissions:
+              type: array
+              items:
+                $ref: '#/components/schemas/CategoryType'
+            requireApproval:
+              type: boolean
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+
+    TrustedCircleMember:
+      type: object
+      properties:
+        userId:
+          type: string
+          format: uuid
+        email:
+          type: string
+          format: email
+        displayName:
+          type: string
+        role:
+          type: string
+          enum: [member, admin]
+        permissions:
+          type: object
+          properties:
+            categories:
+              type: array
+              items:
+                $ref: '#/components/schemas/CategoryType'
+            canView:
+              type: boolean
+            canInviteOthers:
+              type: boolean
+        status:
+          type: string
+          enum: [invited, active, suspended]
+        joinedAt:
+          type: string
+          format: date-time

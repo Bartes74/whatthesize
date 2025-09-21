@@ -1,0 +1,161 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - navigation "Breadcrumb" [ref=e5]:
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "Dashboard" [ref=e8]:
+            - /url: /dashboard
+        - listitem [ref=e9]:
+          - generic [ref=e10]:
+            - img [ref=e11]
+            - generic [ref=e13]: Profile
+    - generic [ref=e14]:
+      - complementary [ref=e15]:
+        - navigation [ref=e16]:
+          - link "👕 Size Management" [ref=e17]:
+            - /url: /profile/sizes
+            - generic [ref=e18]: 👕
+            - text: Size Management
+          - link "📂 Categories & Brands" [ref=e19]:
+            - /url: /profile/categories
+            - generic [ref=e20]: 📂
+            - text: Categories & Brands
+          - link "⚙️ Profile Settings" [ref=e21]:
+            - /url: /profile/settings
+            - generic [ref=e22]: ⚙️
+            - text: Profile Settings
+          - link "👥 Trusted Circles" [ref=e23]:
+            - /url: /profile/circles
+            - generic [ref=e24]: 👥
+            - text: Trusted Circles
+          - link "🎁 Secret Giver" [ref=e25]:
+            - /url: /profile/secret-giver
+            - generic [ref=e26]: 🎁
+            - text: Secret Giver
+      - generic [ref=e29]:
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - heading "Size Management" [level=1] [ref=e33]
+            - paragraph [ref=e34]: Manage your clothing sizes and measurements across different brands
+          - button "Add Size Entry" [ref=e35]:
+            - img [ref=e36]
+            - text: Add Size Entry
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e41]:
+              - heading "Filters & Search" [level=3] [ref=e42]
+              - button "Expand" [ref=e44]
+            - generic [ref=e45]:
+              - generic [ref=e46]:
+                - generic [ref=e47]: Search
+                - textbox "Search" [ref=e48]
+              - generic [ref=e49]:
+                - generic [ref=e50]:
+                  - generic [ref=e51]: Sort by
+                  - combobox "Sort by" [ref=e52]:
+                    - option "Newest first" [selected]
+                    - option "Oldest first"
+                    - option "Name A-Z"
+                    - option "Category"
+                    - option "Brand"
+                - generic [ref=e53]:
+                  - generic [ref=e54]: Order
+                  - combobox "Order" [ref=e55]:
+                    - option "Descending" [selected]
+                    - option "Ascending"
+          - generic [ref=e56]:
+            - generic [ref=e57]: Showing 3 of 3 entries
+            - generic [ref=e59]:
+              - 'button "Sort by: Newest first" [ref=e61]':
+                - generic [ref=e62]: "Sort by:"
+                - generic [ref=e63]: Newest first
+                - img [ref=e64]
+              - button "Sort ascending" [ref=e66]:
+                - img [ref=e67]
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - generic [ref=e71]: "3"
+            - generic [ref=e72]: Total Entries
+          - generic [ref=e73]:
+            - generic [ref=e74]: "3"
+            - generic [ref=e75]: Brands
+          - generic [ref=e76]:
+            - generic [ref=e77]: "3"
+            - generic [ref=e78]: Categories
+          - generic [ref=e79]:
+            - generic [ref=e80]: "3"
+            - generic [ref=e81]: Filtered Results
+        - generic [ref=e82]:
+          - generic [ref=e84]:
+            - generic [ref=e85]:
+              - generic [ref=e86]:
+                - generic [ref=e87]:
+                  - generic [ref=e88]: Shirts
+                  - generic [ref=e89]: Jan 15, 2024
+                - heading "Nike" [level=3] [ref=e90]
+                - generic [ref=e92]: "Size: M"
+              - generic [ref=e93]:
+                - button "Edit" [ref=e94]:
+                  - img [ref=e95]
+                - button "Delete" [ref=e97]:
+                  - img [ref=e98]
+            - button "Measurements" [ref=e101]:
+              - generic [ref=e102]: Measurements
+              - img [ref=e103]
+            - paragraph [ref=e106]:
+              - generic [ref=e107]: "Notes:"
+              - text: Perfect fit for workouts
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - generic [ref=e112]:
+                  - generic [ref=e113]: Pants
+                  - generic [ref=e114]: Jan 10, 2024
+                - heading "Levi's" [level=3] [ref=e115]
+                - generic [ref=e117]: "Size: 32"
+              - generic [ref=e118]:
+                - button "Edit" [ref=e119]:
+                  - img [ref=e120]
+                - button "Delete" [ref=e122]:
+                  - img [ref=e123]
+            - button "Measurements" [ref=e126]:
+              - generic [ref=e127]: Measurements
+              - img [ref=e128]
+            - paragraph [ref=e131]:
+              - generic [ref=e132]: "Notes:"
+              - text: Classic fit jeans
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - generic [ref=e138]: Shoes
+                  - generic [ref=e139]: Jan 5, 2024
+                - heading "Adidas" [level=3] [ref=e140]
+                - generic [ref=e142]: "Size: 42"
+              - generic [ref=e143]:
+                - button "Edit" [ref=e144]:
+                  - img [ref=e145]
+                - button "Delete" [ref=e147]:
+                  - img [ref=e148]
+            - button "Measurements" [ref=e151]:
+              - generic [ref=e152]: Measurements
+              - img [ref=e153]
+            - paragraph [ref=e156]:
+              - generic [ref=e157]: "Notes:"
+              - text: Running shoes
+  - generic [ref=e162] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e163] [cursor=pointer]:
+      - img [ref=e164] [cursor=pointer]
+    - generic [ref=e169] [cursor=pointer]:
+      - button "Open issues overlay" [ref=e170] [cursor=pointer]:
+        - generic [ref=e171] [cursor=pointer]:
+          - generic [ref=e172] [cursor=pointer]: "0"
+          - generic [ref=e173] [cursor=pointer]: "1"
+        - generic [ref=e174] [cursor=pointer]: Issue
+      - button "Collapse issues badge" [ref=e175] [cursor=pointer]:
+        - img [ref=e176] [cursor=pointer]
+  - alert [ref=e178]
+```

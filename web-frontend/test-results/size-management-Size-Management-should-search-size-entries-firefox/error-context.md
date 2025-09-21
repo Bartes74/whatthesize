@@ -1,0 +1,134 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - navigation "Breadcrumb" [ref=e5]:
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "Dashboard" [ref=e8] [cursor=pointer]:
+            - /url: /dashboard
+        - listitem [ref=e9]:
+          - generic [ref=e10]:
+            - img [ref=e11]
+            - generic [ref=e13]: Profile
+    - generic [ref=e14]:
+      - complementary [ref=e15]:
+        - navigation [ref=e16]:
+          - link "👕 Size Management" [ref=e17] [cursor=pointer]:
+            - /url: /profile/sizes
+            - generic [ref=e18] [cursor=pointer]: 👕
+            - text: Size Management
+          - link "📂 Categories & Brands" [ref=e19] [cursor=pointer]:
+            - /url: /profile/categories
+            - generic [ref=e20] [cursor=pointer]: 📂
+            - text: Categories & Brands
+          - link "⚙️ Profile Settings" [ref=e21] [cursor=pointer]:
+            - /url: /profile/settings
+            - generic [ref=e22] [cursor=pointer]: ⚙️
+            - text: Profile Settings
+          - link "👥 Trusted Circles" [ref=e23] [cursor=pointer]:
+            - /url: /profile/circles
+            - generic [ref=e24] [cursor=pointer]: 👥
+            - text: Trusted Circles
+          - link "🎁 Secret Giver" [ref=e25] [cursor=pointer]:
+            - /url: /profile/secret-giver
+            - generic [ref=e26] [cursor=pointer]: 🎁
+            - text: Secret Giver
+      - generic [ref=e29]:
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - heading "Size Management" [level=1] [ref=e33]
+            - paragraph [ref=e34]: Manage your clothing sizes and measurements across different brands
+          - button "Add Size Entry" [ref=e35]:
+            - img [ref=e36]
+            - text: Add Size Entry
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e41]:
+              - heading "Filters & Search" [level=3] [ref=e42]
+              - generic [ref=e43]:
+                - button "Clear all" [ref=e44]
+                - button "Expand" [ref=e45]
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - generic [ref=e48]: Search
+                - textbox "Search" [active] [ref=e49]: Nike
+              - generic [ref=e50]:
+                - generic [ref=e51]:
+                  - generic [ref=e52]: Sort by
+                  - combobox "Sort by" [ref=e53]:
+                    - option "Newest first" [selected]
+                    - option "Oldest first"
+                    - option "Name A-Z"
+                    - option "Category"
+                    - option "Brand"
+                - generic [ref=e54]:
+                  - generic [ref=e55]: Order
+                  - combobox "Order" [ref=e56]:
+                    - option "Descending" [selected]
+                    - option "Ascending"
+            - generic [ref=e59]:
+              - text: "Search: Nike"
+              - button [ref=e60]:
+                - img [ref=e61]
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - text: Showing 1 of 3 entries
+              - generic [ref=e65]: (filtered)
+            - generic [ref=e67]:
+              - 'button "Sort by: Newest first" [ref=e69]':
+                - generic [ref=e70]: "Sort by:"
+                - generic [ref=e71]: Newest first
+                - img [ref=e72]
+              - button "Sort ascending" [ref=e74]:
+                - img [ref=e75]
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: "3"
+            - generic [ref=e80]: Total Entries
+          - generic [ref=e81]:
+            - generic [ref=e82]: "3"
+            - generic [ref=e83]: Brands
+          - generic [ref=e84]:
+            - generic [ref=e85]: "3"
+            - generic [ref=e86]: Categories
+          - generic [ref=e87]:
+            - generic [ref=e88]: "1"
+            - generic [ref=e89]: Filtered Results
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - generic [ref=e96]: Shirts
+                - generic [ref=e97]: Jan 15, 2024
+              - heading "Nike" [level=3] [ref=e98]
+              - generic [ref=e100]: "Size: M"
+            - generic [ref=e101]:
+              - button "Edit" [ref=e102]:
+                - img [ref=e103]
+              - button "Delete" [ref=e105]:
+                - img [ref=e106]
+          - button "Measurements" [ref=e109]:
+            - generic [ref=e110]: Measurements
+            - img [ref=e111]
+          - paragraph [ref=e114]:
+            - generic [ref=e115]: "Notes:"
+            - text: Perfect fit for workouts
+  - generic [ref=e116]:
+    - img [ref=e118]
+    - button "Open Tanstack query devtools" [ref=e167] [cursor=pointer]:
+      - img [ref=e168] [cursor=pointer]
+  - generic [ref=e221] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e222] [cursor=pointer]:
+      - img [ref=e223] [cursor=pointer]
+    - generic [ref=e227] [cursor=pointer]:
+      - button "Open issues overlay" [ref=e228] [cursor=pointer]:
+        - generic [ref=e229] [cursor=pointer]:
+          - generic [ref=e230] [cursor=pointer]: "0"
+          - generic [ref=e231] [cursor=pointer]: "1"
+        - generic [ref=e232] [cursor=pointer]: Issue
+      - button "Collapse issues badge" [ref=e233] [cursor=pointer]:
+        - img [ref=e234] [cursor=pointer]
+  - alert [ref=e236]
+```

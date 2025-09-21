@@ -1,0 +1,145 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - navigation "Breadcrumb" [ref=e5]:
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "Dashboard" [ref=e8]:
+          - /url: /dashboard
+      - listitem [ref=e9]:
+        - generic [ref=e10]:
+          - img [ref=e11]
+          - generic [ref=e13]: Profile
+  - generic [ref=e14]:
+    - complementary [ref=e15]:
+      - navigation [ref=e16]:
+        - link "👕 Size Management" [ref=e17]:
+          - /url: /profile/sizes
+          - generic [ref=e18]: 👕
+          - text: Size Management
+        - link "📂 Categories & Brands" [ref=e19]:
+          - /url: /profile/categories
+          - generic [ref=e20]: 📂
+          - text: Categories & Brands
+        - link "⚙️ Profile Settings" [ref=e21]:
+          - /url: /profile/settings
+          - generic [ref=e22]: ⚙️
+          - text: Profile Settings
+        - link "👥 Trusted Circles" [ref=e23]:
+          - /url: /profile/circles
+          - generic [ref=e24]: 👥
+          - text: Trusted Circles
+        - link "🎁 Secret Giver" [ref=e25]:
+          - /url: /profile/secret-giver
+          - generic [ref=e26]: 🎁
+          - text: Secret Giver
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - heading "Categories & Brands" [level=1] [ref=e30]
+        - paragraph [ref=e31]: Manage clothing categories, brands, and size conversion tables
+      - navigation [ref=e33]:
+        - button "📂Categories 3" [ref=e34]:
+          - generic [ref=e35]: 📂
+          - generic [ref=e36]: Categories
+          - generic [ref=e37]: "3"
+        - button "🏷️Brands 3" [ref=e38]:
+          - generic [ref=e39]: 🏷️
+          - generic [ref=e40]: Brands
+          - generic [ref=e41]: "3"
+        - button "📏Size Conversions 2" [ref=e42]:
+          - generic [ref=e43]: 📏
+          - generic [ref=e44]: Size Conversions
+          - generic [ref=e45]: "2"
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - heading "Category Management" [level=2] [ref=e50]
+            - paragraph [ref=e51]: Manage clothing categories and their measurement requirements
+          - button "Add Category" [ref=e52]:
+            - img [ref=e53]
+            - generic [ref=e55]: Add Category
+        - generic [ref=e56]:
+          - generic [ref=e58]:
+            - generic [ref=e59]:
+              - generic [ref=e60]:
+                - generic [ref=e61]: 👕
+                - generic [ref=e62]:
+                  - heading "T-Shirts" [level=3] [ref=e63]
+                  - paragraph
+              - generic [ref=e64]:
+                - button "Deactivate" [ref=e65]:
+                  - img [ref=e66]
+                - button "Edit" [ref=e68]:
+                  - img [ref=e69]
+                - button "Delete" [ref=e71]:
+                  - img [ref=e72]
+            - paragraph [ref=e74]: Basic t-shirts and casual tops
+            - generic [ref=e75]:
+              - generic [ref=e78]: Color
+              - generic [ref=e79]:
+                - generic [ref=e80]: "Measurements:"
+                - generic [ref=e81]:
+                  - generic [ref=e82]: chest
+                  - generic [ref=e83]: sleeve
+                  - generic [ref=e84]: length
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - generic [ref=e88]:
+                - generic [ref=e89]: 👖
+                - generic [ref=e90]:
+                  - heading "Jeans" [level=3] [ref=e91]
+                  - paragraph
+              - generic [ref=e92]:
+                - button "Deactivate" [ref=e93]:
+                  - img [ref=e94]
+                - button "Edit" [ref=e96]:
+                  - img [ref=e97]
+                - button "Delete" [ref=e99]:
+                  - img [ref=e100]
+            - paragraph [ref=e102]: Denim jeans and casual pants
+            - generic [ref=e103]:
+              - generic [ref=e106]: Color
+              - generic [ref=e107]:
+                - generic [ref=e108]: "Measurements:"
+                - generic [ref=e109]:
+                  - generic [ref=e110]: waist
+                  - generic [ref=e111]: hips
+                  - generic [ref=e112]: inseam
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - generic [ref=e116]:
+                - generic [ref=e117]: 👟
+                - generic [ref=e118]:
+                  - heading "Sneakers" [level=3] [ref=e119]
+                  - paragraph [ref=e120]: Shoes
+              - generic [ref=e121]:
+                - button "Deactivate" [ref=e122]:
+                  - img [ref=e123]
+                - button "Edit" [ref=e125]:
+                  - img [ref=e126]
+                - button "Delete" [ref=e128]:
+                  - img [ref=e129]
+            - paragraph [ref=e131]: Casual and athletic shoes
+            - generic [ref=e132]:
+              - generic [ref=e135]: Color
+              - generic [ref=e136]:
+                - generic [ref=e137]: "Measurements:"
+                - generic [ref=e139]: length
+      - generic [ref=e140]:
+        - generic [ref=e142]:
+          - generic [ref=e145]: 📂
+          - generic [ref=e146]:
+            - paragraph [ref=e147]: Active Categories
+            - paragraph [ref=e148]: "3"
+        - generic [ref=e150]:
+          - generic [ref=e153]: 🏷️
+          - generic [ref=e154]:
+            - paragraph [ref=e155]: Active Brands
+            - paragraph [ref=e156]: "3"
+        - generic [ref=e158]:
+          - generic [ref=e161]: 📏
+          - generic [ref=e162]:
+            - paragraph [ref=e163]: Size Conversions
+            - paragraph [ref=e164]: "2"
+```

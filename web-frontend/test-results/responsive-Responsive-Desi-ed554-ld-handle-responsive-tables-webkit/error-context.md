@@ -1,0 +1,120 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - link "SizeVault" [ref=e7]:
+        - /url: /dashboard
+      - button "Open main menu" [ref=e9]:
+        - generic [ref=e10]: Open main menu
+        - img [ref=e11]
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - heading "Categories & Brands" [level=1] [ref=e19]
+        - paragraph [ref=e20]: Manage clothing categories, brands, and size conversion tables
+      - navigation [ref=e22]:
+        - button "📂 Categories3" [ref=e23]:
+          - generic [ref=e24]: 📂
+          - generic [ref=e25]: Categories
+          - generic [ref=e26]: "3"
+        - button "🏷️ Brands3" [ref=e27]:
+          - generic [ref=e28]: 🏷️
+          - generic [ref=e29]: Brands
+          - generic [ref=e30]: "3"
+        - button "📏 Size2" [ref=e31]:
+          - generic [ref=e32]: 📏
+          - generic [ref=e33]: Size
+          - generic [ref=e34]: "2"
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - heading "Size Conversion Manager" [level=2] [ref=e39]
+            - paragraph [ref=e40]: Manage size conversions between different brands and categories
+          - button "Add" [ref=e41]:
+            - img [ref=e42]
+            - generic [ref=e44]: Add
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - heading "Nike - Formal" [level=3] [ref=e48]
+              - paragraph [ref=e49]: 1 conversion
+            - table [ref=e52]:
+              - rowgroup [ref=e53]:
+                - row "From Size To Size Status Actions" [ref=e54]:
+                  - cell "From Size" [ref=e55]
+                  - cell "To Size" [ref=e56]
+                  - cell "Status" [ref=e57]
+                  - cell "Actions" [ref=e58]
+              - rowgroup [ref=e59]:
+                - row "M L Active" [ref=e60]:
+                  - cell "M" [ref=e61]
+                  - cell "L" [ref=e62]
+                  - cell "Active" [ref=e63]:
+                    - generic [ref=e64]: Active
+                  - cell [ref=e65]:
+                    - generic [ref=e66]:
+                      - button "Deactivate" [ref=e67]:
+                        - img [ref=e68]
+                      - button "Edit" [ref=e70]:
+                        - img [ref=e71]
+                      - button "Delete" [ref=e73]:
+                        - img [ref=e74]
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - heading "Zara - Formal" [level=3] [ref=e78]
+              - paragraph [ref=e79]: 1 conversion
+            - table [ref=e82]:
+              - rowgroup [ref=e83]:
+                - row "From Size To Size Status Actions" [ref=e84]:
+                  - cell "From Size" [ref=e85]
+                  - cell "To Size" [ref=e86]
+                  - cell "Status" [ref=e87]
+                  - cell "Actions" [ref=e88]
+              - rowgroup [ref=e89]:
+                - row "32 34 Active" [ref=e90]:
+                  - cell "32" [ref=e91]
+                  - cell "34" [ref=e92]
+                  - cell "Active" [ref=e93]:
+                    - generic [ref=e94]: Active
+                  - cell [ref=e95]:
+                    - generic [ref=e96]:
+                      - button "Deactivate" [ref=e97]:
+                        - img [ref=e98]
+                      - button "Edit" [ref=e100]:
+                        - img [ref=e101]
+                      - button "Delete" [ref=e103]:
+                        - img [ref=e104]
+      - generic [ref=e106]:
+        - generic [ref=e108]:
+          - generic [ref=e111]: 📂
+          - generic [ref=e112]:
+            - paragraph [ref=e113]: Active Categories
+            - paragraph [ref=e114]: "3"
+        - generic [ref=e116]:
+          - generic [ref=e119]: 🏷️
+          - generic [ref=e120]:
+            - paragraph [ref=e121]: Active Brands
+            - paragraph [ref=e122]: "3"
+        - generic [ref=e124]:
+          - generic [ref=e127]: 📏
+          - generic [ref=e128]:
+            - paragraph [ref=e129]: Size Conversions
+            - paragraph [ref=e130]: "2"
+  - generic [ref=e131]:
+    - img [ref=e133]
+    - button "Open Tanstack query devtools" [ref=e201] [cursor=pointer]:
+      - img [ref=e202] [cursor=pointer]
+  - generic [ref=e274] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e275] [cursor=pointer]:
+      - img [ref=e276] [cursor=pointer]
+    - generic [ref=e281] [cursor=pointer]:
+      - button "Open issues overlay" [ref=e282] [cursor=pointer]:
+        - generic [ref=e283] [cursor=pointer]:
+          - generic [ref=e284] [cursor=pointer]: "0"
+          - generic [ref=e285] [cursor=pointer]: "1"
+        - generic [ref=e286] [cursor=pointer]: Issue
+      - button "Collapse issues badge" [ref=e287] [cursor=pointer]:
+        - img [ref=e288] [cursor=pointer]
+  - alert [ref=e290]
+```

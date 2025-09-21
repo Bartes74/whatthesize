@@ -1,0 +1,124 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - link "SizeVault" [ref=e7]:
+        - /url: /dashboard
+      - button "Open main menu" [ref=e9]:
+        - generic [ref=e10]: Open main menu
+        - img [ref=e11]
+    - generic [ref=e18]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - heading "Size Management" [level=1] [ref=e22]
+          - paragraph [ref=e23]: Manage your clothing sizes and measurements across different brands
+        - button "Add Size Entry" [ref=e24]:
+          - img [ref=e25]
+          - text: Add Size Entry
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e30]:
+            - heading "Filters & Search" [level=3] [ref=e31]
+            - button "Expand" [ref=e33]
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - generic [ref=e36]: Search
+              - textbox "Search" [ref=e37]
+            - generic [ref=e38]:
+              - generic [ref=e39]:
+                - generic [ref=e40]: Sort by
+                - combobox "Sort by" [ref=e41]:
+                  - option "Newest first" [selected]
+                  - option "Oldest first"
+                  - option "Name A-Z"
+                  - option "Category"
+                  - option "Brand"
+              - generic [ref=e42]:
+                - generic [ref=e43]: Order
+                - combobox "Order" [ref=e44]:
+                  - option "Descending" [selected]
+                  - option "Ascending"
+        - generic [ref=e45]:
+          - generic [ref=e46]: Showing 3 of 3 entries
+          - generic [ref=e48]:
+            - 'button "Sort by: Newest first" [ref=e50]':
+              - generic [ref=e51]: "Sort by:"
+              - generic [ref=e52]: Newest first
+              - img [ref=e53]
+            - button "Sort ascending" [ref=e55]:
+              - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]: "3"
+          - generic [ref=e61]: Total Entries
+        - generic [ref=e62]:
+          - generic [ref=e63]: "3"
+          - generic [ref=e64]: Brands
+        - generic [ref=e65]:
+          - generic [ref=e66]: "3"
+          - generic [ref=e67]: Categories
+        - generic [ref=e68]:
+          - generic [ref=e69]: "3"
+          - generic [ref=e70]: Filtered Results
+      - generic [ref=e71]:
+        - generic [ref=e73]:
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - generic [ref=e76]:
+                - generic [ref=e77]: Shirts
+                - generic [ref=e78]: Jan 15, 2024
+              - heading "Nike" [level=3] [ref=e79]
+              - generic [ref=e81]: "Size: M"
+            - generic [ref=e82]:
+              - button "Edit" [ref=e83]:
+                - img [ref=e84]
+              - button "Delete" [ref=e86]:
+                - img [ref=e87]
+          - button "Measurements" [ref=e90]:
+            - generic [ref=e91]: Measurements
+            - img [ref=e92]
+          - paragraph [ref=e95]:
+            - generic [ref=e96]: "Notes:"
+            - text: Perfect fit for workouts
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - generic [ref=e102]: Pants
+                - generic [ref=e103]: Jan 10, 2024
+              - heading "Levi's" [level=3] [ref=e104]
+              - generic [ref=e106]: "Size: 32"
+            - generic [ref=e107]:
+              - button "Edit" [ref=e108]:
+                - img [ref=e109]
+              - button "Delete" [ref=e111]:
+                - img [ref=e112]
+          - button "Measurements" [ref=e115]:
+            - generic [ref=e116]: Measurements
+            - img [ref=e117]
+          - paragraph [ref=e120]:
+            - generic [ref=e121]: "Notes:"
+            - text: Classic fit jeans
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - generic [ref=e125]:
+              - generic [ref=e126]:
+                - generic [ref=e127]: Shoes
+                - generic [ref=e128]: Jan 5, 2024
+              - heading "Adidas" [level=3] [ref=e129]
+              - generic [ref=e131]: "Size: 42"
+            - generic [ref=e132]:
+              - button "Edit" [ref=e133]:
+                - img [ref=e134]
+              - button "Delete" [ref=e136]:
+                - img [ref=e137]
+          - button "Measurements" [ref=e140]:
+            - generic [ref=e141]: Measurements
+            - img [ref=e142]
+          - paragraph [ref=e145]:
+            - generic [ref=e146]: "Notes:"
+            - text: Running shoes
+  - alert [ref=e147]
+```

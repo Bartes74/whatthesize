@@ -1,0 +1,372 @@
+openapi: 3.0.3
+info:
+  title: SizeVault Size Profile Service API
+  description: Size profile management and measurement data
+  version: 1.0.0
+
+servers:
+  - url: https://api.sizevault.com/size-profile/v1
+
+paths:
+  /profiles/{userId}:
+    get:
+      summary: Get user's complete size profile
+      tags: [Profile]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Size profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SizeProfile'
+
+  /profiles/{userId}/categories/{category}:
+    get:
+      summary: Get sizes for specific category
+      tags: [Profile]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: category
+          in: path
+          required: true
+          schema:
+            $ref: '#/components/schemas/CategoryType'
+      responses:
+        '200':
+          description: Category sizes
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/SizeEntry'
+
+    post:
+      summary: Add new size entry
+      tags: [Profile]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: category
+          in: path
+          required: true
+          schema:
+            $ref: '#/components/schemas/CategoryType'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SizeEntryInput'
+      responses:
+        '201':
+          description: Size entry created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SizeEntry'
+
+  /profiles/{userId}/entries/{entryId}:
+    put:
+      summary: Update size entry
+      tags: [Profile]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: entryId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SizeEntryInput'
+      responses:
+        '200':
+          description: Size entry updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SizeEntry'
+
+    delete:
+      summary: Delete size entry
+      tags: [Profile]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: entryId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '204':
+          description: Size entry deleted
+
+  /conversions:
+    get:
+      summary: Get size conversion tables
+      tags: [Conversions]
+      parameters:
+        - name: category
+          in: query
+          schema:
+            $ref: '#/components/schemas/CategoryType'
+        - name: brand
+          in: query
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Conversion tables
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/ConversionTable'
+
+  /measurements/scan:
+    post:
+      summary: Process scanned clothing label
+      tags: [Measurements]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                image:
+                  type: string
+                  format: binary
+                category:
+                  $ref: '#/components/schemas/CategoryType'
+      responses:
+        '200':
+          description: Scanned label data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  brand:
+                    type: string
+                  labelSize:
+                    type: string
+                  confidence:
+                    type: number
+                    minimum: 0
+                    maximum: 1
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  schemas:
+    CategoryType:
+      type: string
+      enum: [shirts, pants, dresses, shoes, underwear, accessories, custom]
+
+    SizeProfile:
+      type: object
+      properties:
+        userId:
+          type: string
+          format: uuid
+        categories:
+          type: object
+          additionalProperties:
+            type: array
+            items:
+              $ref: '#/components/schemas/SizeEntry'
+        lastUpdated:
+          type: string
+          format: date-time
+        version:
+          type: integer
+
+    SizeEntry:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        category:
+          $ref: '#/components/schemas/CategoryType'
+        brand:
+          type: string
+        measurements:
+          type: object
+          properties:
+            labelSize:
+              type: string
+            actualMeasurements:
+              type: object
+              additionalProperties:
+                type: number
+            fitPreference:
+              type: string
+              enum: [tight, regular, loose]
+        metadata:
+          type: object
+          properties:
+            notes:
+              type: string
+              maxLength: 500
+            confidence:
+              type: integer
+              minimum: 1
+              maximum: 5
+            lastWorn:
+              type: string
+              format: date
+              nullable: true
+            purchaseDate:
+              type: string
+              format: date
+              nullable: true
+            imageUrl:
+              type: string
+              format: uri
+              nullable: true
+        encrypted:
+          type: boolean
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+
+    SizeEntryInput:
+      type: object
+      required: [brand, measurements]
+      properties:
+        brand:
+          type: string
+          minLength: 1
+          maxLength: 100
+        measurements:
+          type: object
+          required: [labelSize, fitPreference]
+          properties:
+            labelSize:
+              type: string
+              minLength: 1
+              maxLength: 10
+            actualMeasurements:
+              type: object
+              additionalProperties:
+                type: number
+                minimum: 0
+            fitPreference:
+              type: string
+              enum: [tight, regular, loose]
+        metadata:
+          type: object
+          properties:
+            notes:
+              type: string
+              maxLength: 500
+            confidence:
+              type: integer
+              minimum: 1
+              maximum: 5
+            lastWorn:
+              type: string
+              format: date
+            purchaseDate:
+              type: string
+              format: date
+            imageUrl:
+              type: string
+              format: uri
+
+    ConversionTable:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        category:
+          $ref: '#/components/schemas/CategoryType'
+        brand:
+          type: string
+          nullable: true
+        conversions:
+          type: array
+          items:
+            type: object
+            properties:
+              eu:
+                type: string
+                nullable: true
+              us:
+                type: string
+                nullable: true
+              uk:
+                type: string
+                nullable: true
+              measurements:
+                type: object
+                additionalProperties:
+                  type: number
+              notes:
+                type: string
+                nullable: true
+        lastUpdated:
+          type: string
+          format: date-time
+        source:
+          type: string
+          enum: [official, community, estimated]
+        accuracy:
+          type: number
+          minimum: 0
+          maximum: 1

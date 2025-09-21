@@ -1,0 +1,158 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - navigation "Breadcrumb" [ref=e5]:
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "Dashboard" [ref=e8] [cursor=pointer]:
+            - /url: /dashboard
+        - listitem [ref=e9]:
+          - generic [ref=e10]:
+            - img [ref=e11]
+            - generic [ref=e13]: Profile
+    - generic [ref=e14]:
+      - complementary [ref=e15]:
+        - navigation [ref=e16]:
+          - link "👕 Size Management" [ref=e17] [cursor=pointer]:
+            - /url: /profile/sizes
+            - generic [ref=e18] [cursor=pointer]: 👕
+            - text: Size Management
+          - link "📂 Categories & Brands" [ref=e19] [cursor=pointer]:
+            - /url: /profile/categories
+            - generic [ref=e20] [cursor=pointer]: 📂
+            - text: Categories & Brands
+          - link "⚙️ Profile Settings" [ref=e21] [cursor=pointer]:
+            - /url: /profile/settings
+            - generic [ref=e22] [cursor=pointer]: ⚙️
+            - text: Profile Settings
+          - link "👥 Trusted Circles" [ref=e23] [cursor=pointer]:
+            - /url: /profile/circles
+            - generic [ref=e24] [cursor=pointer]: 👥
+            - text: Trusted Circles
+          - link "🎁 Secret Giver" [ref=e25] [cursor=pointer]:
+            - /url: /profile/secret-giver
+            - generic [ref=e26] [cursor=pointer]: 🎁
+            - text: Secret Giver
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - heading "Categories & Brands" [level=1] [ref=e30]
+          - paragraph [ref=e31]: Manage clothing categories, brands, and size conversion tables
+        - navigation [ref=e33]:
+          - button "📂Categories 3" [ref=e34]:
+            - generic [ref=e35]: 📂
+            - generic [ref=e36]: Categories
+            - generic [ref=e37]: "3"
+          - button "🏷️Brands 3" [ref=e38]:
+            - generic [ref=e39]: 🏷️
+            - generic [ref=e40]: Brands
+            - generic [ref=e41]: "3"
+          - button "📏Size Conversions 2" [active] [ref=e42]:
+            - generic [ref=e43]: 📏
+            - generic [ref=e44]: Size Conversions
+            - generic [ref=e45]: "2"
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - heading "Size Conversion Manager" [level=2] [ref=e50]
+              - paragraph [ref=e51]: Manage size conversions between different brands and categories
+            - button "Add Conversion" [ref=e52]:
+              - img [ref=e53]
+              - generic [ref=e55]: Add Conversion
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - generic [ref=e58]:
+                - heading "Nike - Formal" [level=3] [ref=e59]
+                - paragraph [ref=e60]: 1 conversion
+              - table [ref=e63]:
+                - rowgroup [ref=e64]:
+                  - row "From Size To Size Measurements Notes Status Actions" [ref=e65]:
+                    - cell "From Size" [ref=e66]
+                    - cell "To Size" [ref=e67]
+                    - cell "Measurements" [ref=e68]
+                    - cell "Notes" [ref=e69]
+                    - cell "Status" [ref=e70]
+                    - cell "Actions" [ref=e71]
+                - rowgroup [ref=e72]:
+                  - 'row "M L chest: 102cm sleeve: 67cm length: 72cm Nike runs slightly small Active" [ref=e73]':
+                    - cell "M" [ref=e74]
+                    - cell "L" [ref=e75]
+                    - 'cell "chest: 102cm sleeve: 67cm length: 72cm" [ref=e76]':
+                      - generic [ref=e77]:
+                        - generic [ref=e78]: "chest: 102cm"
+                        - generic [ref=e79]: "sleeve: 67cm"
+                        - generic [ref=e80]: "length: 72cm"
+                    - cell "Nike runs slightly small" [ref=e81]
+                    - cell "Active" [ref=e82]:
+                      - generic [ref=e83]: Active
+                    - cell [ref=e84]:
+                      - generic [ref=e85]:
+                        - button "Deactivate" [ref=e86]:
+                          - img [ref=e87]
+                        - button "Edit" [ref=e89]:
+                          - img [ref=e90]
+                        - button "Delete" [ref=e92]:
+                          - img [ref=e93]
+            - generic [ref=e95]:
+              - generic [ref=e96]:
+                - heading "Zara - Formal" [level=3] [ref=e97]
+                - paragraph [ref=e98]: 1 conversion
+              - table [ref=e101]:
+                - rowgroup [ref=e102]:
+                  - row "From Size To Size Measurements Notes Status Actions" [ref=e103]:
+                    - cell "From Size" [ref=e104]
+                    - cell "To Size" [ref=e105]
+                    - cell "Measurements" [ref=e106]
+                    - cell "Notes" [ref=e107]
+                    - cell "Status" [ref=e108]
+                    - cell "Actions" [ref=e109]
+                - rowgroup [ref=e110]:
+                  - 'row "32 34 waist: 86cm hips: 98cm inseam: 83cm Zara sizes are consistent Active" [ref=e111]':
+                    - cell "32" [ref=e112]
+                    - cell "34" [ref=e113]
+                    - 'cell "waist: 86cm hips: 98cm inseam: 83cm" [ref=e114]':
+                      - generic [ref=e115]:
+                        - generic [ref=e116]: "waist: 86cm"
+                        - generic [ref=e117]: "hips: 98cm"
+                        - generic [ref=e118]: "inseam: 83cm"
+                    - cell "Zara sizes are consistent" [ref=e119]
+                    - cell "Active" [ref=e120]:
+                      - generic [ref=e121]: Active
+                    - cell [ref=e122]:
+                      - generic [ref=e123]:
+                        - button "Deactivate" [ref=e124]:
+                          - img [ref=e125]
+                        - button "Edit" [ref=e127]:
+                          - img [ref=e128]
+                        - button "Delete" [ref=e130]:
+                          - img [ref=e131]
+        - generic [ref=e133]:
+          - generic [ref=e135]:
+            - generic [ref=e138]: 📂
+            - generic [ref=e139]:
+              - paragraph [ref=e140]: Active Categories
+              - paragraph [ref=e141]: "3"
+          - generic [ref=e143]:
+            - generic [ref=e146]: 🏷️
+            - generic [ref=e147]:
+              - paragraph [ref=e148]: Active Brands
+              - paragraph [ref=e149]: "3"
+          - generic [ref=e151]:
+            - generic [ref=e154]: 📏
+            - generic [ref=e155]:
+              - paragraph [ref=e156]: Size Conversions
+              - paragraph [ref=e157]: "2"
+  - generic [ref=e162] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e163] [cursor=pointer]:
+      - img [ref=e164] [cursor=pointer]
+    - generic [ref=e168] [cursor=pointer]:
+      - button "Open issues overlay" [ref=e169] [cursor=pointer]:
+        - generic [ref=e170] [cursor=pointer]:
+          - generic [ref=e171] [cursor=pointer]: "0"
+          - generic [ref=e172] [cursor=pointer]: "1"
+        - generic [ref=e173] [cursor=pointer]: Issue
+      - button "Collapse issues badge" [ref=e174] [cursor=pointer]:
+        - img [ref=e175] [cursor=pointer]
+  - alert [ref=e177]
+```

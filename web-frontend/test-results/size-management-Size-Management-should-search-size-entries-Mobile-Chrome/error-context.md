@@ -1,0 +1,108 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - link "SizeVault" [ref=e7] [cursor=pointer]:
+        - /url: /dashboard
+      - button "Open main menu" [ref=e9]:
+        - generic [ref=e10]: Open main menu
+        - img [ref=e11]
+    - generic [ref=e18]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - heading "Size Management" [level=1] [ref=e22]
+          - paragraph [ref=e23]: Manage your clothing sizes and measurements across different brands
+        - button "Add Size Entry" [ref=e24]:
+          - img [ref=e25]
+          - text: Add Size Entry
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e30]:
+            - heading "Filters & Search" [level=3] [ref=e31]
+            - generic [ref=e32]:
+              - button "Clear all" [ref=e33]
+              - button "Expand" [ref=e34]
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - generic [ref=e37]: Search
+              - textbox "Search" [active] [ref=e38]: Nike
+            - generic [ref=e39]:
+              - generic [ref=e40]:
+                - generic [ref=e41]: Sort by
+                - combobox "Sort by" [ref=e42]:
+                  - option "Newest first" [selected]
+                  - option "Oldest first"
+                  - option "Name A-Z"
+                  - option "Category"
+                  - option "Brand"
+              - generic [ref=e43]:
+                - generic [ref=e44]: Order
+                - combobox "Order" [ref=e45]:
+                  - option "Descending" [selected]
+                  - option "Ascending"
+          - generic [ref=e48]:
+            - text: "Search: Nike"
+            - button [ref=e49]:
+              - img [ref=e50]
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - text: Showing 1 of 3 entries
+            - generic [ref=e54]: (filtered)
+          - generic [ref=e56]:
+            - 'button "Sort by: Newest first" [ref=e58]':
+              - generic [ref=e59]: "Sort by:"
+              - generic [ref=e60]: Newest first
+              - img [ref=e61]
+            - button "Sort ascending" [ref=e63]:
+              - img [ref=e64]
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]: "3"
+          - generic [ref=e69]: Total Entries
+        - generic [ref=e70]:
+          - generic [ref=e71]: "3"
+          - generic [ref=e72]: Brands
+        - generic [ref=e73]:
+          - generic [ref=e74]: "3"
+          - generic [ref=e75]: Categories
+        - generic [ref=e76]:
+          - generic [ref=e77]: "1"
+          - generic [ref=e78]: Filtered Results
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - generic [ref=e85]: Shirts
+              - generic [ref=e86]: Jan 15, 2024
+            - heading "Nike" [level=3] [ref=e87]
+            - generic [ref=e89]: "Size: M"
+          - generic [ref=e90]:
+            - button "Edit" [ref=e91]:
+              - img [ref=e92]
+            - button "Delete" [ref=e94]:
+              - img [ref=e95]
+        - button "Measurements" [ref=e98]:
+          - generic [ref=e99]: Measurements
+          - img [ref=e100]
+        - paragraph [ref=e103]:
+          - generic [ref=e104]: "Notes:"
+          - text: Perfect fit for workouts
+  - generic [ref=e105]:
+    - img [ref=e107]
+    - button "Open Tanstack query devtools" [ref=e155] [cursor=pointer]:
+      - img [ref=e156] [cursor=pointer]
+  - generic [ref=e208] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e209] [cursor=pointer]:
+      - img [ref=e210] [cursor=pointer]
+    - generic [ref=e213] [cursor=pointer]:
+      - button "Open issues overlay" [ref=e214] [cursor=pointer]:
+        - generic [ref=e215] [cursor=pointer]:
+          - generic [ref=e216] [cursor=pointer]: "0"
+          - generic [ref=e217] [cursor=pointer]: "1"
+        - generic [ref=e218] [cursor=pointer]: Issue
+      - button "Collapse issues badge" [ref=e219] [cursor=pointer]:
+        - img [ref=e220] [cursor=pointer]
+  - alert [ref=e222]
+```

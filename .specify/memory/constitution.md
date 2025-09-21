@@ -1,50 +1,70 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Personal Size Management App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Privacy by Design
+Every feature must protect user data sovereignty. All data sharing requires explicit, granular consent. Users maintain complete control over their data visibility and can revoke access at any time. No data monetization without transparent communication and opt-in consent.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. User-Centric Development  
+Features must solve real user problems, not create technical solutions seeking problems. Onboarding and data entry must be gamified to minimize friction. Value delivery starts from day one, even with minimal profile completion. Progressive disclosure guides users through complexity.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. API-First Architecture
+All functionality exposed through documented REST APIs. Microservices architecture enables independent scaling and development. Internal and external APIs follow same standards. Version management and backward compatibility required for all endpoints.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Test-Driven Development (NON-NEGOTIABLE)
+Minimum 80% test coverage for business logic. Integration tests mandatory for API contracts, data flows, and third-party integrations. Performance tests required for all user-facing features. Security tests for all data handling operations.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Dual Market Symbiosis
+B2C and B2B segments developed in parallel, reinforcing each other. Consumer app drives data collection and user acquisition. Business version monetizes aggregated insights. Network effects prioritized over individual feature development.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Technical Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Performance Requirements
+- Page load time <3 seconds on 3G connection
+- API response time <200ms for 95th percentile
+- Offline mode for core functionality
+- Mobile data usage optimization mandatory
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Security & Compliance
+- End-to-end encryption for sensitive data
+- GDPR/RODO compliance from day one
+- Quarterly security audits required
+- Incident response plan maintained and tested
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Scalability Standards
+- Architecture must handle 1M+ users without redesign
+- Database sharding strategy defined upfront
+- Caching layer required for frequently accessed data
+- Load balancing and auto-scaling configured
+
+## Development Workflow
+
+### Code Quality Gates
+- All code requires peer review before merge
+- Automated linting and formatting checks
+- Breaking changes require migration plan
+- Documentation updates mandatory for API changes
+
+### Release Process
+- Feature flags for gradual rollout
+- A/B testing framework integrated
+- Rollback plan for every deployment
+- Performance monitoring on all releases
+
+### Data Governance
+- User consent tracked and auditable
+- Data retention policies enforced
+- Right to deletion implemented
+- Anonymous analytics only
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+The Constitution supersedes all project decisions. Any practice conflicting with these principles requires explicit exemption approval. Amendments require:
+- Written proposal with business justification
+- Technical review by architecture team
+- 1-week comment period
+- Approval from product, tech, and business leads
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All pull requests must verify constitutional compliance. Complexity additions require documented justification. Teams should reference CLAUDE.md for implementation guidance.
+
+**Version**: 1.0.0 | **Ratified**: 2025-01-15 | **Last Amended**: 2025-01-15

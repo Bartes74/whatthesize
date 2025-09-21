@@ -1,0 +1,119 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - link "SizeVault" [ref=e7]:
+      - /url: /dashboard
+    - button "Open main menu" [ref=e9]:
+      - generic [ref=e10]: Open main menu
+      - img [ref=e11]
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - heading "Categories & Brands" [level=1] [ref=e19]
+      - paragraph [ref=e20]: Manage clothing categories, brands, and size conversion tables
+    - navigation [ref=e22]:
+      - button "📂 Categories3" [ref=e23]:
+        - generic [ref=e24]: 📂
+        - generic [ref=e25]: Categories
+        - generic [ref=e26]: "3"
+      - button "🏷️ Brands3" [ref=e27]:
+        - generic [ref=e28]: 🏷️
+        - generic [ref=e29]: Brands
+        - generic [ref=e30]: "3"
+      - button "📏 Size2" [ref=e31]:
+        - generic [ref=e32]: 📏
+        - generic [ref=e33]: Size
+        - generic [ref=e34]: "2"
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - heading "Category Management" [level=2] [ref=e39]
+          - paragraph [ref=e40]: Manage clothing categories and their measurement requirements
+        - button "Add" [ref=e41]:
+          - img [ref=e42]
+          - generic [ref=e44]: Add
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - generic [ref=e50]: 👕
+              - generic [ref=e51]:
+                - heading "T-Shirts" [level=3] [ref=e52]
+                - paragraph
+            - generic [ref=e53]:
+              - button "Deactivate" [ref=e54]:
+                - img [ref=e55]
+              - button "Edit" [ref=e57]:
+                - img [ref=e58]
+              - button "Delete" [ref=e60]:
+                - img [ref=e61]
+          - paragraph [ref=e63]: Basic t-shirts and casual tops
+          - generic [ref=e64]:
+            - generic [ref=e67]: Color
+            - generic [ref=e68]:
+              - generic [ref=e69]: "Measurements:"
+              - generic [ref=e70]:
+                - generic [ref=e71]: chest
+                - generic [ref=e72]: sleeve
+                - generic [ref=e73]: length
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - generic [ref=e78]: 👖
+              - generic [ref=e79]:
+                - heading "Jeans" [level=3] [ref=e80]
+                - paragraph
+            - generic [ref=e81]:
+              - button "Deactivate" [ref=e82]:
+                - img [ref=e83]
+              - button "Edit" [ref=e85]:
+                - img [ref=e86]
+              - button "Delete" [ref=e88]:
+                - img [ref=e89]
+          - paragraph [ref=e91]: Denim jeans and casual pants
+          - generic [ref=e92]:
+            - generic [ref=e95]: Color
+            - generic [ref=e96]:
+              - generic [ref=e97]: "Measurements:"
+              - generic [ref=e98]:
+                - generic [ref=e99]: waist
+                - generic [ref=e100]: hips
+                - generic [ref=e101]: inseam
+        - generic [ref=e103]:
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - generic [ref=e106]: 👟
+              - generic [ref=e107]:
+                - heading "Sneakers" [level=3] [ref=e108]
+                - paragraph [ref=e109]: Shoes
+            - generic [ref=e110]:
+              - button "Deactivate" [ref=e111]:
+                - img [ref=e112]
+              - button "Edit" [ref=e114]:
+                - img [ref=e115]
+              - button "Delete" [ref=e117]:
+                - img [ref=e118]
+          - paragraph [ref=e120]: Casual and athletic shoes
+          - generic [ref=e121]:
+            - generic [ref=e124]: Color
+            - generic [ref=e125]:
+              - generic [ref=e126]: "Measurements:"
+              - generic [ref=e128]: length
+    - generic [ref=e129]:
+      - generic [ref=e131]:
+        - generic [ref=e134]: 📂
+        - generic [ref=e135]:
+          - paragraph [ref=e136]: Active Categories
+          - paragraph [ref=e137]: "3"
+      - generic [ref=e139]:
+        - generic [ref=e142]: 🏷️
+        - generic [ref=e143]:
+          - paragraph [ref=e144]: Active Brands
+          - paragraph [ref=e145]: "3"
+      - generic [ref=e147]:
+        - generic [ref=e150]: 📏
+        - generic [ref=e151]:
+          - paragraph [ref=e152]: Size Conversions
+          - paragraph [ref=e153]: "2"
+```
